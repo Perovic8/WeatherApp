@@ -1,0 +1,38 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Frontend (Vite/React)
+# =========================
+frontend/**/node_modules/
+frontend/**/dist/
+frontend/**/.vite/
+frontend/**/.env
+frontend/**/.env.*   # IMPORTANT: prevent leaking API URLs/keys
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Backend (.NET)
+# =========================
+backend/**/bin/
+backend/**/obj/
+backend/**/.vs/
+backend/**/*.user
+backend/**/*.suo
+backend/**/*.cache
+backend/**/appsettings.Development.json
+backend/**/appsettings.*.Development.json
+backend/**/secrets.json
+
+# =========================
+# Docker / DB
+# =========================
+**/*_pgdata/
