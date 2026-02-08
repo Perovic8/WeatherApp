@@ -1,12 +1,12 @@
 Frontend:
 
-- the frontend is built with React and TypeScript, using Vite for fast development and builds. 
-- UI is implemented with Material UI (MUI) components and icons, while React Router handles client-side routing and protected routes. 
+- the frontend is built with React and TypeScript, using Vite for fast development and builds.
+- UI is implemented with Material UI (MUI) components and icons, while React Router handles client-side routing and protected routes.
 - Recharts is used to visualize forecast and statistics data in charts. Code quality is maintained with ESLint and TypeScript tooling.
 
 Backend:
 
-- the backend is implemented in ASP.NET Core (.NET 10) using Entity Framework Core with a PostgreSQL database. 
+- the backend is implemented in ASP.NET Core (.NET 10) using Entity Framework Core with a PostgreSQL database.
 - authentication and authorization are handled via JWT Bearer authentication and ASP.NET Core Identity.
 - AutoMapper is used for clean DTO mapping, and Swagger (Swashbuckle) provides API documentation and testing support.
 
@@ -32,10 +32,14 @@ User: postgres
 Password: postgres
 
 Backend config:
----------------
-Copy backend/WeatherApp.API/appsettings.Development.example.json → appsettings.Development.json
-Set OpenWeather:ApiKey to your own OpenWeather key
-Set Jwt:SigningKey to a long random secret (32+ chars)
+----------------
+In backend/WeatherApp.API/ create appsettings.Development.json by copying the example file:
+appsettings.Development.example.json → appsettings.Development.json
+
+Set:
+
+OpenWeather:ApiKey = your OpenWeather API key
+Jwt:SigningKey = long random string (32+ chars)
 
 Run Backend
 ---------------
