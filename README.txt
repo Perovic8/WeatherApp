@@ -31,6 +31,12 @@ DB: weatherappDB
 User: postgres
 Password: postgres
 
+Backend config:
+---------------
+Copy backend/WeatherApp.API/appsettings.Development.example.json → appsettings.Development.json
+Set OpenWeather:ApiKey to your own OpenWeather key
+Set Jwt:SigningKey to a long random secret (32+ chars)
+
 Run Backend
 ---------------
 
